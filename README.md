@@ -50,7 +50,20 @@ Or just open `index.html` in a browser.
 All text lives in `index.html`. The email appears in three places: the hero button, the contact
 link, and the `data-email` attribute on the copy button — update all three if it changes.
 
-## Deploying
+## Live site
 
-Static site, so any host works. On Vercel: import the repo, framework preset **Other**, no build
-command, output directory `.`.
+Deployed on Vercel as the project **myself** (team `shiv-c617`):
+
+- https://myself-shiv-c617.vercel.app
+- https://myself-rouge-alpha.vercel.app
+
+Build settings: framework preset **Eleventy** with build command `true` and output directory `.`,
+which simply publishes the repository root as static files. Pushes do not auto-deploy, so after a
+change run a new deployment from the branch.
+
+### Public access
+
+The account's deployment protection is set to *Vercel Authentication for all deployments except
+custom domains*, so the `*.vercel.app` URL asks for a Vercel login. To make it public either attach
+a custom domain or set **Project → Settings → Deployment Protection → Vercel Authentication** to
+*Disabled*.
